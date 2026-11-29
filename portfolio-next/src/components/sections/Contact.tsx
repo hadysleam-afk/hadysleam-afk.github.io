@@ -11,6 +11,7 @@ export default function Contact() {
       <span className="mail" id="mailTxt">hadysleam@gmail.com</span>
       <button className="btn" id="copyBtn" data-en="Copy email" data-ar="انسخ الإيميل">Copy email</button>
       <a className="btn" href="mailto:hadysleam@gmail.com?subject=Project%20inquiry" data-en="Email me" data-ar="ابعتلي إيميل">Email me</a>
+      <a className="btn ghost" href="/images/Hady_Sleam_CV.pdf" target="_blank" rel="noopener" data-en="Download CV" data-ar="حمّل السيرة الذاتية">Download CV</a>
       <a className="btn ghost" href="https://wa.me/201008236359" target="_blank" rel="noopener" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a>
     </div>
     <div className="socials rv">
