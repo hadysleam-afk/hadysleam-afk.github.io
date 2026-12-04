@@ -15,6 +15,7 @@ export default function Contact() {
       <a className="btn ghost" href="https://wa.me/201008236359" target="_blank" rel="noopener" data-en="WhatsApp" data-ar="واتساب">WhatsApp</a>
     </div>
     <div className="socials rv">
+      <a className="soc" href="https://www.youtube.com/@HadyBuilds" target="_blank" rel="noopener">YouTube</a>
       <a className="soc" href="https://github.com/hadysleam-afk" target="_blank" rel="noopener">GitHub</a>
       <a className="soc" href="https://www.linkedin.com/in/hady-sleam/" target="_blank" rel="noopener">LinkedIn</a>
       <a className="soc" href="https://www.upwork.com/freelancers/~01c9da43528178eab2" target="_blank" rel="noopener">Upwork</a>

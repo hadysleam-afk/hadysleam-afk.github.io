@@ -39,7 +39,7 @@ export default function Work() {
         <div className="note" data-en="DEMO: the chat runs on a simulated WhatsApp channel with sample products. The Meta WhatsApp Cloud API adapter is written but not connected to a live account." data-ar="ديمو: المحادثة بتشتغل على قناة واتساب محاكاة ببيانات منتجات تجريبية. كود الربط مع Meta WhatsApp Cloud API مكتوب لكنه مش موصول بحساب حقيقي.">DEMO: the chat runs on a simulated WhatsApp channel with sample products. The Meta WhatsApp Cloud API adapter is written but not connected to a live account.</div>
         <div className="stack"><span>Node.js</span><span>Express</span><span>WhatsApp Cloud API</span></div>
         <a className="proj-link" href="https://github.com/hadysleam-afk/hady-store-bot" target="_blank" rel="noopener" data-en="View on GitHub →" data-ar="شوفه على GitHub ←">View on GitHub &rarr;</a>
-        <a className="proj-link" href="https://youtu.be/vm7PgQq7-iY" target="_blank" rel="noopener" data-en="Watch the demo video →" data-ar="شوف فيديو الديمو ←">Watch the demo video &rarr;</a>
+        <a className="proj-link" href="https://youtu.be/S5Z7acdQM4k" target="_blank" rel="noopener" data-en="Watch the demo video →" data-ar="شوف فيديو الديمو ←">Watch the demo video &rarr;</a>
       </div>
     </article>
     <article className="proj rv">
@@ -76,6 +76,7 @@ export default function Work() {
         <div className="stack"><span>Node.js</span><span>PostgreSQL</span><span>PWA</span><span>RTL</span></div>
         <a className="proj-link" href="https://qawem-main.pages.dev" target="_blank" rel="noopener" data-en="Open the live demo →" data-ar="افتح الديمو ←">Open the live demo &rarr;</a>
         <a className="proj-link" href="https://github.com/hadysleam-afk/qawem" target="_blank" rel="noopener" data-en="View on GitHub →" data-ar="شوفه على GitHub ←">View on GitHub &rarr;</a>
+        <a className="proj-link" href="https://youtu.be/En9FkoGs53M" target="_blank" rel="noopener" data-en="Watch the launch video →" data-ar="شوف فيديو الإطلاق ←">Watch the launch video &rarr;</a>
       </div>
     </article>
     <article className="proj rv">
@@ -144,9 +145,9 @@ export default function Work() {
     <h2 className="rv" data-en="Watch the walkthrough." data-ar="شاهد الشرح.">Watch the walkthrough.</h2>
     <p className="sec-sub rv" data-en="A short video tour of this portfolio and the projects in it: a Node.js, Laravel and SQL backend developer's work, with the demo projects labeled as demos." data-ar="فيديو قصير بيعرض البورتفوليو والمشاريع اللي فيه: شغل مطور باك إند بـNode.js وLaravel وSQL، والمشاريع التجريبية مكتوب عليها إنها ديمو.">A short video tour of this portfolio and the projects in it: a Node.js, Laravel and SQL backend developer&apos;s work, with the demo projects labeled as demos.</p>
     <div className="rv" style={{ position: "relative", width: "100%", maxWidth: 900, aspectRatio: "16 / 9", margin: "24px auto 0" }}>
-      <iframe src="https://www.youtube-nocookie.com/embed/jjIy2_hu-pY" title="Hady Sleam | Backend Developer Portfolio | Node.js, Laravel & SQL" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
+      <iframe src="https://www.youtube-nocookie.com/embed/kS8rEJpXIxM" title="Hady Sleam | Backend Developer Portfolio | Node.js, Laravel & SQL" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
     </div>
-    <p className="sec-sub rv" style={{ textAlign: "center" }}><a className="proj-link" href="https://youtu.be/jjIy2_hu-pY" target="_blank" rel="noopener" data-en="Open on YouTube →" data-ar="افتحه على يوتيوب ←">Open on YouTube &rarr;</a></p>
+    <p className="sec-sub rv" style={{ textAlign: "center", display: "flex", gap: 22, justifyContent: "center", flexWrap: "wrap" }}><a className="proj-link" href="https://youtu.be/kS8rEJpXIxM" target="_blank" rel="noopener" data-en="Open this video on YouTube →" data-ar="افتح الفيديو على يوتيوب ←">Open this video on YouTube &rarr;</a><a className="proj-link" href="https://www.youtube.com/@HadyBuilds" target="_blank" rel="noopener" data-en="All project videos: @HadyBuilds →" data-ar="كل فيديوهات المشاريع: ‎@HadyBuilds ←">All project videos: @HadyBuilds &rarr;</a></p>
   </div>
 </section>
 
