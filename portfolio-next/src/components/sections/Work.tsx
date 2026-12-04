@@ -144,9 +144,14 @@ export default function Work() {
     <div className="label rv" data-en="Portfolio Video" data-ar="فيديو البورتفوليو">Portfolio Video</div>
     <h2 className="rv" data-en="Watch the walkthrough." data-ar="شاهد الشرح.">Watch the walkthrough.</h2>
     <p className="sec-sub rv" data-en="A short video tour of this portfolio and the projects in it: a Node.js, Laravel and SQL backend developer's work, with the demo projects labeled as demos." data-ar="فيديو قصير بيعرض البورتفوليو والمشاريع اللي فيه: شغل مطور باك إند بـNode.js وLaravel وSQL، والمشاريع التجريبية مكتوب عليها إنها ديمو.">A short video tour of this portfolio and the projects in it: a Node.js, Laravel and SQL backend developer&apos;s work, with the demo projects labeled as demos.</p>
-    <div className="rv" style={{ position: "relative", width: "100%", maxWidth: 900, aspectRatio: "16 / 9", margin: "24px auto 0" }}>
-      <iframe src="https://www.youtube-nocookie.com/embed/kS8rEJpXIxM" title="Hady Sleam | Backend Developer Portfolio | Node.js, Laravel & SQL" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
-    </div>
+    <a className="rv" href="https://youtu.be/kS8rEJpXIxM" target="_blank" rel="noopener" aria-label="Watch the portfolio walkthrough on YouTube" style={{ display: "block", position: "relative", width: "100%", maxWidth: 900, margin: "24px auto 0", border: "1px solid var(--line)", background: "#000", lineHeight: 0 }}>
+      <img src={`${B}/images/youtube-portfolio.jpg`} alt="Hady Sleam portfolio walkthrough video on YouTube" width="1280" height="720" style={{ width: "100%", height: "auto", display: "block", opacity: 0.9 }} />
+      <span aria-hidden="true" style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ width: 78, height: 78, borderRadius: "50%", background: "rgba(255,255,255,0.93)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 34px rgba(0,0,0,0.5)" }}>
+          <span style={{ width: 0, height: 0, borderTop: "15px solid transparent", borderBottom: "15px solid transparent", borderLeft: "24px solid #e11d2e", marginLeft: 6 }} />
+        </span>
+      </span>
+    </a>
     <p className="sec-sub rv" style={{ textAlign: "center", display: "flex", gap: 22, justifyContent: "center", flexWrap: "wrap" }}><a className="proj-link" href="https://youtu.be/kS8rEJpXIxM" target="_blank" rel="noopener" data-en="Open this video on YouTube →" data-ar="افتح الفيديو على يوتيوب ←">Open this video on YouTube &rarr;</a><a className="proj-link" href="https://www.youtube.com/@HadyBuilds" target="_blank" rel="noopener" data-en="All project videos: @HadyBuilds →" data-ar="كل فيديوهات المشاريع: ‎@HadyBuilds ←">All project videos: @HadyBuilds &rarr;</a></p>
   </div>
 </section>
