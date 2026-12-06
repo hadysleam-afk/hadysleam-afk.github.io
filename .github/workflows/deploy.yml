@@ -40,6 +40,29 @@ jobs:
           cp -r portfolio-next/out/. site/
           mkdir -p site/preview-next
           cp -r portfolio-next/out/. site/preview-next/
+      - name: Redirect the old root page to the new portfolio
+        run: |
+          cat > site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <head>
+          <meta charset="utf-8">
+          <title>Hady Sleam | hady-portfolio.pages.dev</title>
+          <meta name="robots" content="noindex">
+          <link rel="canonical" href="https://hady-portfolio.pages.dev/">
+          <meta http-equiv="refresh" content="0; url=https://hady-portfolio.pages.dev/">
+          <script>
+          (function () {
+            var hash = location.hash === "#top" ? "" : location.hash;
+            location.replace("https://hady-portfolio.pages.dev/" + hash);
+          })();
+          </script>
+          </head>
+          <body style="background:#0a0a0a;color:#eee;font:16px/1.5 system-ui,sans-serif;padding:48px">
+          <p>This site moved to <a style="color:#e33" href="https://hady-portfolio.pages.dev/">hady-portfolio.pages.dev</a>.</p>
+          </body>
+          </html>
+          HTML
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
